@@ -3,6 +3,7 @@
 body{
     font-family: "Roboto", sans-serif;
     line-height: 1.6;
+    font-size: 1rem;
     color: #333;
     margin: 0;
     padding: 0;
@@ -38,6 +39,8 @@ body{
 
 .articulo-contenedor{
     padding: 40px;
+    /* display: flex; */
+    flex-wrap: wrap;
     /* border: 1px solid; */
 }
 
@@ -92,6 +95,8 @@ img{
     border-style: none;
     border-width: 0px;
     border-radius: 25px;
+    height: auto;
+    max-width: 100%;
 }
 
 a{ /* esto no se q hace, me lo robe de otra pagina, pq se miraba bn chido  */
@@ -106,6 +111,27 @@ footer{
     background-color: #333;
     color: #fafafa;
     text-align: center;
-    padding: 40px;
+    padding: 40px 20px;
+    max-width: 100%
 }
 
+@media (max-width: 900px) {
+    .layout-principal{
+        grid-template-columns: 1fr;
+    }
+
+    .panel-autor{
+        /* position: static; */
+        display: none; /* Hace que ya no se muestre el panel de autor */
+    }
+
+    body{
+        font-size: 1.5rem;
+    }
+
+     footer{ /* no supe hacerlo responsive :p */
+        display: grid;
+        flex-wrap: wrap;
+
+    }
+}
