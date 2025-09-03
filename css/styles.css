@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: "Roboto", sans-serif;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.layout-principal{
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.panel-autor{
+    height: fit-content;
+    position: sticky;
+    top: 40px;
+    padding: 55px;
+}
+
+.autor-info img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.redes-sociales{
+    margin: 0 auto;
+    padding: 0 auto;
+}
+
+.articulo-contenedor{
+    padding: 40px;
+    /* border: 1px solid; */
+}
+
+.encabezado-articulo{
+    text-align: center;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.navegacion-secciones{
+    padding: 10px;
+    margin-bottom: 30px;
+    background-color: #fafafa;
+    border: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    border-radius: 8px;
+}
+
+.navegacion-secciones ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navegacion-secciones a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+.informacion-contacto p{
+    padding: 0 auto;
+    margin: 0 auto;
+}
+
+main section{
+    margin-bottom: 30px;
+}
+
+blockquote{
+    border-left: 4px solid #ccc;
+    padding-left: 20px;
+    margin: 20px;
+}
+
+img{
+    border-style: none;
+    border-width: 0px;
+    border-radius: 25px;
+}
+
+a{ /* esto no se q hace, me lo robe de otra pagina, pq se miraba bn chido  */
+     --inline-link-color: #993d1f; 
+    border-bottom: 1px solid var(--inline-link-color); 
+    color: var(--inline-link-color) !important;
+    padding-bottom: 2px;
+    text-decoration: none;
+}
+
+footer{
+    background-color: #333;
+    color: #fafafa;
+    text-align: center;
+    padding: 40px;
+}
+

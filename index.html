@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué son los DNS?</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" xintegrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <div class="layout-principal">
+        <aside class="panel-autor">
+            <div class="autor-info">
+                <img src="img/image.png" alt="foto de perfil">
+                <h3>Carlos Pardo</h3>
+                <p>Estudiante autodidacta de la carrera en Sistemas Computacionales en la Universidad Autonoma de Chiapas (UNACH).</p>
+            </div>
+            <div class="redes-sociales">
+                <h4>Redes Sociales</h4>
+                <a href="https://www.linkedin.com/in/carlos-pardo-2b69a522a/" target="_blank">
+                    <i class="fa-brands fa-linkedin icono-red"></i>
+                    <span>LinkedIn</span> |
+                </a>
+                <a href="https://github.com/Daesrock" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </aside>
+        <div class="articulo-contenedor">
+            <header class="encabezado-articulo">
+                <h1>DNS (DOMAIN NAME SYSTEM)</h1>
+                <p>
+                    DNS permite a los usuarios conectarse a sitios web usando nombres de dominio en vez de direcciones IP. Descubre cómo funciona DNS.
+                </p>
+            </header>
+
+        <nav class="navegacion-secciones">
+            <ul>
+                <li></li>
+                <li><a href="#que-es-un-dns">¿Qué es un DNS?</a></li>
+                <li><a href="#como-funcionan-los-dns">¿Cómo funcionan los DNS?</a></li>
+                <li><a href="#tipos-de-registros-dns">Tipos de DNS</a></li>
+                <li><a href="#seguridad-dns">Seguridad DNS</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section id="que-es-un-dns">
+                <h2>¿Qué es un DNS?</h2>
+                <img src="img/DNS.png" alt="DNS Domain Name System" sizes="(max-width: 800px) 100vw, 800px">
+                <p>
+                    El Sistema de Nombres de Dominio <strong>(DNS)</strong> es uno de los pilares fundamentales del funcionamiento de Internet, aunque a menudo opera de forma invisible para el usuario. Su función principal es traducir los nombres de dominio que las personas pueden leer y recordar (como http://www.google.com) en <a href="https://es.wikipedia.org/wiki/Direcci%C3%B3n_IP">direcciones IP</a> numéricas (como 142.250.217.68) que las máquinas utilizan para comunicarse entre sí.
+                </p>
+                <p>
+                    Se le conoce comúnmente como la “guía telefónica de Internet”. En lugar de tener que memorizar una compleja serie de números para cada sitio web que deseas visitar, simplemente escribes su nombre, y el sistema DNS se encarga de encontrar la dirección correcta para establecer la conexión. Sin el DNS, la navegación web sería impráctica y la experiencia de usuario, muy deficiente.
+                </p>
+                <p>
+                    Los componentes esenciales del ecosistema <strong>DNS</strong> son:
+                </p>
+                <ul>
+                    <li>Cliente DNS: El dispositivo del usuario (computadora, smartphone) que inici la solicitud.</li>
+                    <li>Servidores DNS: Una red global y jerárquica de servidores que almacenan la información de los dominios y sus correspondientes IPs.</li>
+                    <li>Registros DNS: Las unidades de información dentro de los servidores que asocian los dominios con direcciones IP y otros datos.</li>
+                </ul>
+                <blockquote>"Sin el <strong>DNS</strong>, Internet tal como lo conocemos no podría funcionar. Sería un caos de números y direcciones IP imposibles de recordar para el usuario promedio."</blockquote>
+            </section>
+
+            <section id="como-funcionan-los-dns">
+                <h2>¿Cómo funcionan los DNS?</h2>
+                <p>
+                    Cuando introduces un nombre de dominio en tu navegador, se desencadena un proceso de consulta de varios pasos que, a pesar de su complejidad, se completa en una fracción de segundo.
+                </p>
+                <ul>
+                    <li>Solicitud del Usuario y Caché Local: Tu navegador y sistema operativo primero buscan en su propia memoria (caché) para ver si ya conocen la dirección IP del dominio. Si no es así, la consulta pasa a un servidor DNS recursivo.</li>
+                    <li>Servidor DNS Recursivo: Generalmente es proporcionado por tu proveedor de servicios de Internet <a href="https://en.wikipedia.org/wiki/Internet_service_provider">(ISP)</a>. Este servidor actúa como intermediario y se encarga de realizar la búsqueda completa si no tiene la respuesta en su propia caché.</li>
+                    <li>Consulta a Servidores Raíz: El servidor recursivo pregunta a uno de los 13 servidores raíz lógicos del mundo. Estos no conocen la IP final, pero dirigen la consulta al servidor de Dominio de Nivel Superior <a href="https://www.cloudflare.com/es-es/learning/dns/top-level-domain/">(TLD)</a> apropiado (por ejemplo, el que gestiona los dominios .com).</li>
+                    <li>Consulta a Servidores TLD: El servidor TLD (Top-Level Domain) recibe la solicitud y, a su vez, redirige al servidor recursivo hacia el servidor de nombres autoritativo que tiene la información específica para ese dominio.</li>
+                    <li>Consulta al Servidor de Nombres Autoritativo: Este es el servidor final en la cadena. Posee la información oficial y definitiva del dominio. Responde al servidor recursivo con la dirección IP correcta.</li>
+                    <li>Respuesta y Conexión Final: El servidor recursivo guarda la respuesta en su caché para acelerar futuras peticiones y envía la dirección IP a tu computadora. Finalmente, tu navegador utiliza esta IP para conectarse directamente con el servidor del sitio web.</li>
+                </ul>
+                <p>
+                    Puedes afinar tus conocimientos sobre los DNS viendo el siguiente video:
+                </p>
+                <div class="video-dns">
+                    <iframe width="584" height="329" src="https://www.youtube.com/embed/UVR9lhUGAyU" title="DNS Explained in 100 Seconds" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </section>
+
+            <section id="tipos-de-registros-dns">
+                <h2>Tipos de Registros DNS más Comunes</h2>
+                <p>
+                    La información dentro de los servidores DNS se organiza en diferentes tipos de registros.<br>Cada uno tiene un propósito específico.
+                </p>
+                <ol>
+                    <li>Registro A (Address): Es el registro más común. Asocia un nombre de dominio directamente con una dirección IPv4. o Ejemplo: ejemplo.com apunta a 93.184.216.34.</li>
+                    <li>Registro AAAA (Quad A): Similar al registro A, pero asocia un dominio con una dirección IPv6, la nueva generación del protocolo de Internet. o Ejemplo: ejemplo.com apunta a 2606:2800:220:1:248:1893:25c8:1946.</li>
+                    <li>Registro CNAME (Canonical Name): Crea un alias, apuntando un nombre de dominio a otro nombre de dominio en lugar de a una IP. Es útil para dirigir subdominios (blog.ejemplo.com) al dominio principal (ejemplo.com).</li>
+                    <li>Registro MX (Mail Exchange): Especifica cuáles son los servidores de correo responsables de recibir los correos electrónicos enviados a un dominio.</li>
+                    <li>Registro NS (Name Server): Indica qué servidores son los autoritativos para un dominio determinado.</li>
+                </ol>
+                <img src="img/DNS_2.png" alt="DNS" sizes="(max-width: 800px) 100vw, 800px">
+            </section>
+
+            <section id="seguridad-dns">
+                <h2>Seguridad en el DNS</h2>
+                <p>
+                    Debido a su rol crítico, el DNS es un objetivo frecuente de ciberataques. Las amenazas más comunes incluyen:
+                </p>
+                <ul>
+                    <li>Envenenamiento de caché DNS (DNS Spoofing): Los atacantes introducen registros falsos en la caché de un servidor DNS para redirigir a los usuarios a sitios maliciosos (por ejemplo, una página de phishing que imita a un banco).</li>
+                    <li>Ataques de Denegación de Servicio (DDoS): Se inunda un servidor DNS con un volumen masivo de solicitudes para sobrecargarlo y hacer que los sitios web que dependen de él dejen de ser accesibles. Para mitigar estos riesgos, se han desarrollado tecnologías de seguridad avanzadas:</li>
+                    <li>DNSSEC (Domain Name System Security Extensions): Añade una capa de autenticación al DNS mediante firmas digitales. Esto permite que el cliente verifique que la respuesta recibida es legítima y no ha sido manipulada.</li>
+                    <li>DNS sobre HTTPS (DoH) y DNS sobre TLS (DoT): Son protocolos que cifran las consultas DNS entre el cliente y el servidor. Esto protege la privacidad del usuario, impidiendo que terceros (como los ISP) puedan espiar qué sitios web visita.</li>
+                </ul>
+            </section>
+        </main>
+        </div>
+    </div>
+    <footer class="informacion-contacto">
+        <h3>Contacto</h3>
+        <p>carlos.pardo29@unach.mx</p>
+        <p>961-123-1234</p>
+        <h6>Copyright&copy; 2025 Todos los derechos reservados.</h6>
+    </footer>
+</body>
+</html>
